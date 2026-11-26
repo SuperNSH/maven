@@ -1,5 +1,7 @@
 # nsh-maven
 
+> **Moved.** This tool is now part of [`nsh-native-deps`](https://crates.io/crates/nsh-native-deps), which also links Apple, Linux and Windows SDKs. It gets no more releases here, and this repository is archived. To switch: `cargo install nsh-native-deps`, then run `nsh-native-deps android add`, `remove`, `sync` and `list` in place of `nsh-maven add` and so on. `android/maven/` and `maven.json` stay as they are. Source: https://github.com/SuperNSH/native-deps
+
 Android libraries from Maven repositories for Native Shell (NSH) apps and nshm crates.
 
 NSH packages Android libraries (`.aar`, `.jar`, `.dex`) that an app lists in `nsh.json` `android.libraries`, or that a crate lists in `[package.metadata.nsh.android] libraries`. It reads only local files and resolves no Maven dependencies, so an SDK such as Firebase or ML Kit means finding and downloading dozens of artifacts by hand. `nsh-maven` does that once:

@@ -1,3 +1,6 @@
+//! **Moved to [`nsh-native-deps`](https://crates.io/crates/nsh-native-deps)** (`nsh_native_deps::maven`),
+//! which gets the releases from now on.
+//!
 //! Android libraries published to Maven repositories (Google's and Maven
 //! Central), resolved with their dependencies once and vendored into a
 //! Native Shell (NSH) app or nshm crate, so that `nsh package` keeps reading

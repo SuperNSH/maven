@@ -1,6 +1,6 @@
 [package]
 name = "nsh-maven"
-description = "Resolve Android libraries from Maven repositories and vendor them into Native Shell (NSH) apps and nshm crates"
+description = "Moved to nsh-native-deps (`nsh-native-deps android`). Resolves Android libraries from Maven repositories for Native Shell (NSH) apps"
 version.workspace = true
 edition.workspace = true
 license.workspace = true

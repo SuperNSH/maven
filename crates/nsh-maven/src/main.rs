@@ -52,6 +52,7 @@ enum Command {
 }
 
 fn main() {
+    eprintln!("note: nsh-maven is now `nsh-native-deps android` (cargo install nsh-native-deps)");
     if let Err(e) = run(Cli::parse()) {
         eprintln!("error: {e:#}");
         std::process::exit(1);
